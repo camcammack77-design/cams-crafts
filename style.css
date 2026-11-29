@@ -60,19 +60,104 @@ section {
     border-radius: 8px;
 }
 
-/* Craft photo gallery */
+/* Homepage craft photo gallery */
 .craft-gallery {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
+    align-items: center;
     gap: 20px;
 }
 
 .craft-gallery img {
     width: 30%;
     min-width: 180px;
-    height: 220px;
-    object-fit: cover;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* Images used on individual pages */
+.page-image {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* Projects table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #a97870;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #a97870;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f7d3df;
+}
+
+/* Contact form */
+form {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #a97870;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    background-color: #a97870;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+form button:hover {
+    background-color: #875e57;
+}
+
+/* Video styling */
+video {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    margin: 20px auto;
     border-radius: 8px;
 }
 
@@ -82,4 +167,29 @@ footer {
     text-align: center;
     padding: 20px;
     margin-top: 30px;
+}
+
+/* Mobile-friendly layout */
+@media (max-width: 600px) {
+    main {
+        width: 92%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .craft-gallery img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
 }
